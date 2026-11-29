@@ -1,0 +1,23 @@
+{
+  "2026-11-26": {
+    "date": "2026-11-26",
+    "totalPlayTime": 10817331,
+    "loginTime": 1795711091397,
+    "logoutTime": 1795723196066,
+    "sessionsCount": 722
+  },
+  "2026-11-27": {
+    "date": "2026-11-27",
+    "totalPlayTime": 42882426,
+    "loginTime": 1795723196066,
+    "logoutTime": 1795808324548,
+    "sessionsCount": 2862
+  },
+  "2026-11-28": {
+    "date": "2026-11-28",
+    "totalPlayTime": 3203923,
+    "loginTime": 1795812223729,
+    "logoutTime": 1795815888255,
+    "sessionsCount": 214
+  }
+}

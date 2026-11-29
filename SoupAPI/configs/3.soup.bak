@@ -1,0 +1,1397 @@
+{
+  "Modules": [
+    {
+      "language": {
+        "enabled": true,
+        "bind": -1,
+        "setting.language.language.name": "Русский"
+      }
+    },
+    {
+      "fakeplayer": {
+        "enabled": false,
+        "bind": -1,
+        "setting.fakeplayer.autototem.name": false,
+        "setting.fakeplayer.regen.name": true,
+        "setting.fakeplayer.invisibility.name": false,
+        "setting.fakeplayer.armor.name": ""
+      }
+    },
+    {
+      "keybind": {
+        "enabled": true,
+        "bind": -1
+      }
+    },
+    {
+      "theme": {
+        "enabled": true,
+        "bind": -1,
+        "group.theme.appearance.name": {
+          "state": false,
+          "setting.theme.thememode.name": "Dark",
+          "setting.theme.soft.name": false,
+          "setting.theme.blurstrength.name": 1.0
+        },
+        "group.theme.clientcolors.name": {
+          "state": false,
+          "setting.theme.colormode.name": "Duo",
+          "setting.theme.clientcolor.name": {
+            "selectedColorIndex": 1,
+            "colors": [
+              -1,
+              -16777216,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.theme.fadespeed.name": 1.0
+        },
+        "group.theme.customtheme.name": {
+          "state": false,
+          "setting.theme.mainguicolor.name": -15066592,
+          "setting.theme.guirectcolor.name": -14803420,
+          "setting.theme.guirectcolor2.name": -14540246,
+          "setting.theme.rectcolor.name": -14935006,
+          "setting.theme.rectdarkercolor.name": -15198176,
+          "setting.theme.blurrectcolor.name": -14935006,
+          "setting.theme.textcolor.name": -2829096,
+          "setting.theme.descriptioncolor.name": -7894892
+        }
+      }
+    },
+    {
+      "armor": {
+        "enabled": false,
+        "bind": -1,
+        "setting.armor.draggablescale.name": 1.0
+      }
+    },
+    {
+      "bossbars": {
+        "enabled": false,
+        "bind": -1,
+        "setting.bossbars.draggablescale.name": 1.0
+      }
+    },
+    {
+      "consumable": {
+        "enabled": false,
+        "bind": -1,
+        "group.consumable.items.name": {
+          "state": false,
+          "setting.consumable.itemtypes.name": "Golden Apple,Enchanted Golden Apple,Totem,Ender Pearl"
+        },
+        "group.consumable.display.name": {
+          "state": false,
+          "setting.consumable.layout.name": "Line",
+          "setting.consumable.showcount.name": true,
+          "setting.consumable.scale.name": 1.0,
+          "setting.consumable.showbackground.name": true
+        }
+      }
+    },
+    {
+      "cooldowns": {
+        "enabled": false,
+        "bind": -1,
+        "group.cooldowns.header.name": {
+          "state": false,
+          "setting.cooldowns.showheader.name": true,
+          "setting.cooldowns.darkenheader.name": true
+        },
+        "setting.cooldowns.draggablescale.name": 1.0
+      }
+    },
+    {
+      "moduleslist": {
+        "enabled": false,
+        "bind": -1,
+        "setting.moduleslist.sortmode.name": "Length",
+        "group.moduleslist.appearance.name": {
+          "state": false,
+          "setting.moduleslist.showbackground.name": true,
+          "setting.moduleslist.lowercase.name": false
+        },
+        "group.moduleslist.colors.name": {
+          "state": false,
+          "setting.moduleslist.gradienttext.name": true,
+          "setting.moduleslist.sideline.name": true,
+          "setting.moduleslist.gradientsideline.name": true
+        },
+        "setting.moduleslist.draggablescale.name": 1.0
+      }
+    },
+    {
+      "crosshair": {
+        "enabled": false,
+        "bind": -1,
+        "group.crosshair.appearance.name": {
+          "state": false,
+          "setting.crosshair.style.name": "Cross",
+          "setting.crosshair.animationtype.name": "Ease Out"
+        },
+        "group.crosshair.crosssize.name": {
+          "state": false,
+          "setting.crosshair.width.name": 4.0,
+          "setting.crosshair.height.name": 1.0
+        },
+        "group.crosshair.blobsize.name": {
+          "state": false,
+          "setting.crosshair.blobsize.name": 6.0,
+          "setting.crosshair.blobthickness.name": 2.0,
+          "setting.crosshair.outlinethickness.name": 3.5
+        },
+        "group.crosshair.ringsize.name": {
+          "state": false,
+          "setting.crosshair.ringsize.name": 18.0,
+          "setting.crosshair.ringthickness.name": 0.3,
+          "setting.crosshair.ringroundness.name": 0.15
+        },
+        "group.crosshair.position.name": {
+          "state": false,
+          "setting.crosshair.attackindent.name": 10.0,
+          "setting.crosshair.indent.name": 0.0
+        },
+        "group.crosshair.dynamic.name": {
+          "state": false,
+          "setting.crosshair.dynamic.name": false,
+          "setting.crosshair.dynamicinvert.name": true,
+          "setting.crosshair.dynamicrange.name": 15.0,
+          "setting.crosshair.dynamicspeed.name": 3.0,
+          "setting.crosshair.dynamicbackspeed.name": 5.0
+        },
+        "group.crosshair.basiccolors.name": {
+          "state": false,
+          "setting.crosshair.invertcolor.name": false,
+          "setting.crosshair.colormode.name": "Sync",
+          "setting.crosshair.targetcolor.name": -65536
+        },
+        "group.crosshair.customcolors.name": {
+          "state": false,
+          "setting.crosshair.colorcount.name": "Solo",
+          "setting.crosshair.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.crosshair.coloranimation.name": "Wave"
+        },
+        "group.crosshair.blobmultipliers.name": {
+          "state": false,
+          "setting.crosshair.attacksizemultiplier.name": 0.9,
+          "setting.crosshair.entitywidthmultiplier.name": 0.7,
+          "setting.crosshair.entityheightmultiplier.name": 0.2,
+          "setting.crosshair.hitstretchmultiplier.name": 0.0
+        },
+        "group.crosshair.blobspeeds.name": {
+          "state": false,
+          "setting.crosshair.coloranimationspeed.name": 2.0,
+          "setting.crosshair.hitanimationspeed.name": 5.0
+        },
+        "group.crosshair.fill.name": {
+          "state": false,
+          "setting.crosshair.enablefill.name": true,
+          "setting.crosshair.fillmaxalpha.name": 0.5
+        }
+      }
+    },
+    {
+      "hotbar": {
+        "enabled": false,
+        "bind": -1,
+        "setting.hotbar.statusbarsmode.name": "Default",
+        "setting.hotbar.showbinds.name": false,
+        "setting.hotbar.barsglow.name": true,
+        "setting.hotbar.barstext.name": true,
+        "setting.hotbar.experiencebar.name": false,
+        "setting.hotbar.draggablescale.name": 1.0
+      }
+    },
+    {
+      "hotkeys": {
+        "enabled": false,
+        "bind": -1,
+        "setting.hotkeys.mode.name": "All",
+        "group.hotkeys.header.name": {
+          "state": false,
+          "setting.hotkeys.showheader.name": true,
+          "setting.hotkeys.darkenheader.name": true
+        },
+        "setting.hotkeys.draggablescale.name": 1.0
+      }
+    },
+    {
+      "icons": {
+        "enabled": true,
+        "bind": -1,
+        "group.icons.general.name": {
+          "state": false,
+          "setting.icons.showicons.name": true,
+          "setting.icons.coloredicons.name": true,
+          "setting.icons.icongradient.name": true
+        }
+      }
+    },
+    {
+      "inventory": {
+        "enabled": false,
+        "bind": -1,
+        "group.inventory.header.name": {
+          "state": false,
+          "setting.inventory.showheader.name": true,
+          "setting.inventory.darkenheader.name": true
+        },
+        "setting.inventory.draggablescale.name": 1.0
+      }
+    },
+    {
+      "itemoverlay": {
+        "enabled": false,
+        "bind": -1,
+        "group.itemoverlay.general.name": {
+          "state": false,
+          "setting.itemoverlay.enableitemscale.name": false,
+          "setting.itemoverlay.itemscale.name": 1.0
+        },
+        "group.itemoverlay.durability.name": {
+          "state": false,
+          "setting.itemoverlay.customdurabilitybar.name": true,
+          "setting.itemoverlay.durabilitybarshadow.name": true
+        },
+        "group.itemoverlay.durabilitycolor.name": {
+          "state": false,
+          "setting.itemoverlay.barcolormode.name": "Sync",
+          "setting.itemoverlay.barcolorcount.name": "Solo",
+          "setting.itemoverlay.bargradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.itemoverlay.barcoloranimation.name": "Wave"
+        },
+        "group.itemoverlay.stackcount.name": {
+          "state": false,
+          "setting.itemoverlay.customstackcount.name": true,
+          "setting.itemoverlay.usecustomfont.name": true,
+          "setting.itemoverlay.addprefix.name": true,
+          "setting.itemoverlay.enablecustomcolor.name": false,
+          "setting.itemoverlay.stackcountcolor.name": -1
+        },
+        "group.itemoverlay.cooldown.name": {
+          "state": false,
+          "setting.itemoverlay.customcooldown.name": true,
+          "setting.itemoverlay.cooldownstyle.name": "Bar",
+          "setting.itemoverlay.showcooldownnumber.name": false
+        },
+        "group.itemoverlay.cooldowncolor.name": {
+          "state": false,
+          "setting.itemoverlay.cooldowncolormode.name": "Sync",
+          "setting.itemoverlay.cooldowncolor.name": -1,
+          "setting.itemoverlay.cooldownalpha.name": 0.5
+        }
+      }
+    },
+    {
+      "nofire": {
+        "enabled": false,
+        "bind": -1,
+        "setting.nofire.hidefire.name": false,
+        "setting.nofire.yoffset.name": -0.2,
+        "setting.nofire.firealpha.name": 0.5
+      }
+    },
+    {
+      "notifications": {
+        "enabled": false,
+        "bind": -1,
+        "setting.notifications.draggablescale.name": 1.0
+      }
+    },
+    {
+      "playerinfo": {
+        "enabled": false,
+        "bind": -1,
+        "group.playerinfo.appearance.name": {
+          "state": false,
+          "setting.playerinfo.position.name": "Horizontal",
+          "setting.playerinfo.style.name": "Split",
+          "setting.playerinfo.showbackground.name": true
+        },
+        "setting.playerinfo.coloredseparators.name": false,
+        "setting.playerinfo.separatorgradient.name": false,
+        "setting.playerinfo.components.name": "BPS,TPS,XYZ",
+        "setting.playerinfo.draggablescale.name": 1.0
+      }
+    },
+    {
+      "potions": {
+        "enabled": false,
+        "bind": -1,
+        "group.potions.header.name": {
+          "state": false,
+          "setting.potions.showheader.name": true,
+          "setting.potions.darkenheader.name": true
+        },
+        "setting.potions.romannumerals.name": false,
+        "setting.potions.coloredeffects.name": true,
+        "setting.potions.draggablescale.name": 1.0
+      }
+    },
+    {
+      "scoreboard": {
+        "enabled": false,
+        "bind": -1,
+        "group.scoreboard.header.name": {
+          "state": false,
+          "setting.scoreboard.showheader.name": true,
+          "setting.scoreboard.darkenheader.name": true
+        },
+        "setting.scoreboard.draggablescale.name": 1.0
+      }
+    },
+    {
+      "tablist": {
+        "enabled": false,
+        "bind": -1,
+        "group.tablist.friends.name": {
+          "state": false,
+          "setting.tablist.friendcolormode.name": "Sync",
+          "setting.tablist.friendcolor.name": -1439773583
+        },
+        "setting.tablist.extendedTab.name": false
+      }
+    },
+    {
+      "targethud": {
+        "enabled": true,
+        "bind": -1,
+        "group.targethud.appearance.name": {
+          "state": false,
+          "setting.targethud.style.name": "Default",
+          "setting.targethud.displaymode.name": "2D"
+        },
+        "setting.targethud.livetime.name": 1.0,
+        "group.targethud.display.name": {
+          "state": false,
+          "setting.targethud.scale.name": 1.0,
+          "setting.targethud.backalpha.name": 0.7,
+          "setting.targethud.animationtype.name": "Decelerate",
+          "setting.targethud.animationmode.name": "Both",
+          "setting.targethud.animationspeed.name": 200.0
+        },
+        "group.targethud.position3d.name": {
+          "state": false,
+          "setting.targethud.anchor3d.name": "HEAD",
+          "setting.targethud.xoffset3d.name": 0.0
+        },
+        "group.targethud.particles.name": {
+          "state": false,
+          "setting.targethud.particles.name": true,
+          "setting.targethud.particlespawnloc.name": "Face",
+          "setting.targethud.particlemode.name": "",
+          "setting.targethud.particlecount.name": 7.0,
+          "setting.targethud.particlesize.name": 6.0,
+          "setting.targethud.particlespeed.name": 3.0,
+          "setting.targethud.particlelifetime.name": 2.0
+        },
+        "group.targethud.particlecolor.name": {
+          "state": false,
+          "setting.targethud.particlecolormode.name": "Sync",
+          "setting.targethud.particlecolorcount.name": "Solo",
+          "setting.targethud.particlecolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.targethud.particlecoloranimation.name": "Wave"
+        },
+        "group.targethud.network.name": {
+          "state": false,
+          "setting.targethud.linkdistance.name": 50.0,
+          "setting.targethud.maxlinks.name": 3.0
+        }
+      }
+    },
+    {
+      "totempop": {
+        "enabled": false,
+        "bind": -1,
+        "setting.totempop.size.name": 0.4,
+        "setting.totempop.alpha.name": 0.9,
+        "setting.totempop.volume.name": 1.0,
+        "setting.totempop.fakekey.name": 80
+      }
+    },
+    {
+      "watermark": {
+        "enabled": false,
+        "bind": -1,
+        "group.watermark.appearance.name": {
+          "state": false,
+          "setting.watermark.style.name": "Mono",
+          "setting.watermark.showbackground.name": true
+        },
+        "group.watermark.colors.name": {
+          "state": false,
+          "setting.watermark.coloredseparators.name": false,
+          "setting.watermark.separatorgradient.name": false
+        },
+        "setting.watermark.clientinfo.name": "Icon,User",
+        "setting.watermark.systeminfo.name": "FPS,Ping",
+        "setting.watermark.draggablescale.name": 0.93
+      }
+    },
+    {
+      "balancer": {
+        "enabled": false,
+        "bind": -1,
+        "setting.balancer.fixtype.name": "Vanilla"
+      }
+    },
+    {
+      "aspectratio": {
+        "enabled": false,
+        "bind": -1,
+        "group.aspectratio.main.name": {
+          "state": false,
+          "setting.aspectratio.usepreset.name": true,
+          "setting.aspectratio.preset.name": "4:3",
+          "setting.aspectratio.factor.name": 1.0
+        }
+      }
+    },
+    {
+      "endcrystal": {
+        "enabled": false,
+        "bind": -1,
+        "group.endcrystal.colors.name": {
+          "state": false,
+          "setting.endcrystal.colormode.name": "Sync",
+          "setting.endcrystal.colorcount.name": "Solo",
+          "setting.endcrystal.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.endcrystal.coloranimation.name": "Wave"
+        },
+        "group.endcrystal.model.name": {
+          "state": false,
+          "setting.endcrystal.modelparts.name": "Outer Glass,Inner Glass,Cube",
+          "setting.endcrystal.yoffset.name": 0.0,
+          "setting.endcrystal.size.name": 2.0
+        },
+        "group.endcrystal.animations.name": {
+          "state": false,
+          "setting.endcrystal.animationspeed.name": 1.0,
+          "setting.endcrystal.breakduration.name": 1.0,
+          "setting.endcrystal.breakscalemultiplier.name": 0.5
+        }
+      }
+    },
+    {
+      "handtweaks": {
+        "enabled": false,
+        "bind": -1,
+        "group.handtweaks.swing.name": {
+          "state": false,
+          "setting.handtweaks.enableswing.name": false,
+          "setting.handtweaks.swingtype.name": "Vanilla",
+          "setting.handtweaks.swingspeed.name": 1.0
+        },
+        "group.handtweaks.customtranslate.name": {
+          "state": false,
+          "setting.handtweaks.customtranslatex.name": 0.56,
+          "setting.handtweaks.customtranslatey.name": -0.32,
+          "setting.handtweaks.customtranslatez.name": -0.72
+        },
+        "group.handtweaks.customrotate.name": {
+          "state": false,
+          "setting.handtweaks.customrotatex.name": 0.0,
+          "setting.handtweaks.customrotatey.name": 0.0,
+          "setting.handtweaks.customrotatez.name": 0.0
+        },
+        "group.handtweaks.customswingrotat.name": {
+          "state": false,
+          "setting.handtweaks.customswingrotatex.name": -60.0,
+          "setting.handtweaks.customswingrotatey.name": 0.0,
+          "setting.handtweaks.customswingrotatez.name": 0.0
+        },
+        "group.handtweaks.mainposition.name": {
+          "state": false,
+          "setting.handtweaks.mainhandx.name": 0.0,
+          "setting.handtweaks.mainhandy.name": 0.0,
+          "setting.handtweaks.mainhandz.name": 0.0
+        },
+        "group.handtweaks.mainrotation.name": {
+          "state": false,
+          "setting.handtweaks.mainhandpitch.name": 0.0,
+          "setting.handtweaks.mainhandyaw.name": 0.0,
+          "setting.handtweaks.mainhandroll.name": 0.0
+        },
+        "setting.handtweaks.mainhandscale.name": 1.0,
+        "group.handtweaks.offposition.name": {
+          "state": false,
+          "setting.handtweaks.offhandx.name": 0.0,
+          "setting.handtweaks.offhandy.name": 0.0,
+          "setting.handtweaks.offhandz.name": 0.0
+        },
+        "group.handtweaks.offrotation.name": {
+          "state": false,
+          "setting.handtweaks.offhandpitch.name": 0.0,
+          "setting.handtweaks.offhandyaw.name": 0.0,
+          "setting.handtweaks.offhandroll.name": 0.0
+        },
+        "setting.handtweaks.offhandscale.name": 1.0
+      }
+    },
+    {
+      "hitsounds": {
+        "enabled": false,
+        "bind": -1,
+        "group.hitsounds.customsound.name": {
+          "state": false,
+          "setting.hitsounds.enablecustomsound.name": false,
+          "setting.hitsounds.soundtype.name": "Hit",
+          "setting.hitsounds.volume.name": 1.0,
+          "setting.hitsounds.pitch.name": 1.0,
+          "setting.hitsounds.onlycrits.name": false
+        },
+        "group.hitsounds.vanilla.name": {
+          "state": false,
+          "setting.hitsounds.sweepvolume.name": 1.0,
+          "setting.hitsounds.critvolume.name": 1.0,
+          "setting.hitsounds.knockbackvolume.name": 1.0
+        }
+      }
+    },
+    {
+      "killeffect": {
+        "enabled": false,
+        "bind": -1,
+        "group.killeffect.effect.name": {
+          "state": false,
+          "setting.killeffect.effecttype.name": "Particles",
+          "setting.killeffect.friendeffecttype.name": "Thunder",
+          "setting.killeffect.showforfriends.name": true,
+          "setting.killeffect.targettype.name": "Both"
+        },
+        "group.killeffect.colors.name": {
+          "state": false,
+          "setting.killeffect.colormode.name": "Sync",
+          "setting.killeffect.colorcount.name": "Solo",
+          "setting.killeffect.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.killeffect.coloranimation.name": "Wave"
+        },
+        "group.killeffect.appearance.name": {
+          "state": false,
+          "setting.killeffect.mode.name": "Stars,Hearts,Bloom",
+          "setting.killeffect.physics.name": "Emerge",
+          "setting.killeffect.scale.name": 1.5
+        },
+        "group.killeffect.behavior.name": {
+          "state": false,
+          "setting.killeffect.lifetime.name": 3.0,
+          "setting.killeffect.speed.name": 1.0,
+          "setting.killeffect.amount.name": 30.0
+        },
+        "setting.killeffect.linkdistance.name": 1.0,
+        "group.killeffect.trs.name": {
+          "state": false,
+          "setting.killeffect.trslifetime.name": 1.8,
+          "setting.killeffect.trsextraspeed.name": 1.0,
+          "setting.killeffect.trsdisablered.name": false
+        },
+        "group.killeffect.sound.name": {
+          "state": false,
+          "setting.killeffect.enablesound.name": false,
+          "setting.killeffect.soundtype.name": "Neptune",
+          "setting.killeffect.soundvolume.name": 1.0,
+          "setting.killeffect.soundpitch.name": 1.0
+        }
+      }
+    },
+    {
+      "nameprotect": {
+        "enabled": false,
+        "bind": -1,
+        "group.nameprotect.protection.name": {
+          "state": false,
+          "setting.nameprotect.name.name": "подпишись",
+          "setting.nameprotect.friends.name": false
+        }
+      }
+    },
+    {
+      "trinket": {
+        "enabled": false,
+        "bind": -1,
+        "group.trinket.physics.name": {
+          "state": false,
+          "setting.trinket.gravity.name": 0.5,
+          "setting.trinket.weight.name": 1.0,
+          "setting.trinket.friction.name": 0.98,
+          "setting.trinket.bounce.name": 0.7,
+          "setting.trinket.groundfriction.name": 0.9
+        },
+        "group.trinket.trail.name": {
+          "state": false,
+          "setting.trinket.enabletrail.name": true,
+          "setting.trinket.trailcolormode.name": "Sync",
+          "setting.trinket.trailcolor.name": -1,
+          "setting.trinket.minspeed.name": 0.5,
+          "setting.trinket.traillength.name": 15.0,
+          "setting.trinket.trailsizemodifier.name": 1.0
+        },
+        "group.trinket.appearance.name": {
+          "state": false,
+          "setting.trinket.icontype.name": "Atom",
+          "setting.trinket.iconcolormode.name": "Sync",
+          "setting.trinket.iconcolor.name": -1,
+          "setting.trinket.iconsize.name": 16.0
+        },
+        "group.trinket.sound.name": {
+          "state": false,
+          "setting.trinket.soundtype.name": "Default",
+          "setting.trinket.soundvolume.name": 1.0
+        },
+        "group.trinket.particles.name": {
+          "state": false,
+          "setting.trinket.enableparticles.name": true,
+          "setting.trinket.particlemode.name": "Bloom,Stars",
+          "setting.trinket.particlecount.name": 7.0,
+          "setting.trinket.particlesize.name": 6.0,
+          "setting.trinket.particlespeed.name": 3.0,
+          "setting.trinket.particlemaxradius.name": 50.0,
+          "setting.trinket.particlelifetime.name": 2.0
+        },
+        "group.trinket.particlecolor.name": {
+          "state": false,
+          "setting.trinket.particlecolormode.name": "Sync",
+          "setting.trinket.particlecolorcount.name": "Solo",
+          "setting.trinket.particlecolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.trinket.particlecoloranimation.name": "Wave"
+        },
+        "group.trinket.network.name": {
+          "state": false,
+          "setting.trinket.linkdistance.name": 50.0,
+          "setting.trinket.maxlinks.name": 3.0
+        }
+      }
+    },
+    {
+      "ambientparticles": {
+        "enabled": false,
+        "bind": -1,
+        "group.ambientparticles.colors.name": {
+          "state": false,
+          "setting.ambientparticles.colormode.name": "Sync",
+          "setting.ambientparticles.colorcount.name": "Solo",
+          "setting.ambientparticles.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.ambientparticles.coloranimation.name": "Wave"
+        },
+        "group.ambientparticles.appearance.name": {
+          "state": false,
+          "setting.ambientparticles.mode.name": "Geometric",
+          "setting.ambientparticles.physics.name": "Fly"
+        },
+        "group.ambientparticles.regular.name": {
+          "state": false,
+          "setting.ambientparticles.regularcount.name": 100.0,
+          "setting.ambientparticles.regularscale.name": 2.5
+        },
+        "group.ambientparticles.firefly.name": {
+          "state": false,
+          "setting.ambientparticles.fireflycount.name": 30.0,
+          "setting.ambientparticles.fireflyscale.name": 1.0,
+          "setting.ambientparticles.firefly.traillength.name": 20.0
+        },
+        "group.ambientparticles.geometrics.name": {
+          "state": false,
+          "setting.ambientparticles.geometricscount.name": 50.0,
+          "setting.ambientparticles.geometricsscale.name": 2.0
+        },
+        "group.ambientparticles.network.name": {
+          "state": false,
+          "setting.ambientparticles.linkdistance.name": 5.0,
+          "setting.ambientparticles.maxlinks.name": 5.0
+        },
+        "group.ambientparticles.spawn.name": {
+          "state": false,
+          "setting.ambientparticles.spawnradius.name": 25.0,
+          "setting.ambientparticles.spawnheight.name": 4.0
+        }
+      }
+    },
+    {
+      "hitbubbles": {
+        "enabled": false,
+        "bind": -1,
+        "group.hitbubbles.colors.name": {
+          "state": false,
+          "setting.hitbubbles.colormode.name": "Sync",
+          "setting.hitbubbles.colorcount.name": "Solo",
+          "setting.hitbubbles.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.hitbubbles.coloranimation.name": "Wave"
+        },
+        "setting.hitbubbles.bubblestyle.name": "Portal",
+        "setting.hitbubbles.animationtype.name": "Both",
+        "group.hitbubbles.duration.name": {
+          "state": false,
+          "setting.hitbubbles.appearduration.name": 0.3,
+          "setting.hitbubbles.existduration.name": 0.5,
+          "setting.hitbubbles.disappearduration.name": 0.5
+        },
+        "group.hitbubbles.animation.name": {
+          "state": false,
+          "setting.hitbubbles.appearinterpolation.name": "Bounce",
+          "setting.hitbubbles.disappearinterpolation.name": "Smooth",
+          "setting.hitbubbles.rotatespeed.name": 2.0,
+          "setting.hitbubbles.scale.name": 0.75
+        },
+        "setting.hitbubbles.onlycrits.name": false
+      }
+    },
+    {
+      "hitparticles": {
+        "enabled": false,
+        "bind": -1,
+        "group.hitparticles.colors.name": {
+          "state": false,
+          "setting.hitparticles.colormode.name": "Sync",
+          "setting.hitparticles.colorcount.name": "Solo",
+          "setting.hitparticles.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.hitparticles.coloranimation.name": "Wave"
+        },
+        "group.hitparticles.textcolors.name": {
+          "state": false,
+          "setting.hitparticles.healcolor.name": -13641408,
+          "setting.hitparticles.damagecolor.name": -973005
+        },
+        "group.hitparticles.appearance.name": {
+          "state": false,
+          "setting.hitparticles.mode.name": "Stars,Hearts,Bloom",
+          "setting.hitparticles.physics.name": "Fly",
+          "setting.hitparticles.scale.name": 3.0
+        },
+        "group.hitparticles.behavior.name": {
+          "state": false,
+          "setting.hitparticles.lifetime.name": 2.0,
+          "setting.hitparticles.speed.name": 2.0
+        },
+        "group.hitparticles.spawn.name": {
+          "state": false,
+          "setting.hitparticles.spawnloc.name": "Hit Loc",
+          "setting.hitparticles.showself.name": true,
+          "setting.hitparticles.onlycrits.name": false,
+          "setting.hitparticles.amount.name": 2.0,
+          "setting.hitparticles.spawnfrequency.name": 1.0
+        },
+        "setting.hitparticles.linkdistance.name": 3.0
+      }
+    },
+    {
+      "totemparticles": {
+        "enabled": false,
+        "bind": -1,
+        "group.totemparticles.colors.name": {
+          "state": false,
+          "setting.totemparticles.colormode.name": "Vanilla",
+          "setting.totemparticles.colorcount.name": "Solo",
+          "setting.totemparticles.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.totemparticles.coloranimation.name": "Wave"
+        },
+        "group.totemparticles.appearance.name": {
+          "state": false,
+          "setting.totemparticles.mode.name": "Bloom",
+          "setting.totemparticles.physics.name": "Fly"
+        },
+        "group.totemparticles.behavior.name": {
+          "state": false,
+          "setting.totemparticles.particlecount.name": 30.0,
+          "setting.totemparticles.emitterduration.name": 30.0,
+          "setting.totemparticles.lifetime.name": 3.0,
+          "setting.totemparticles.speed.name": 0.5,
+          "setting.totemparticles.scale.name": 1.5
+        },
+        "setting.totemparticles.linkdistance.name": 1.0
+      }
+    },
+    {
+      "blockhighlight": {
+        "enabled": false,
+        "bind": -1
+      }
+    },
+    {
+      "chinahat": {
+        "enabled": false,
+        "bind": -1,
+        "group.chinahat.colors.name": {
+          "state": false,
+          "setting.chinahat.colormode.name": "Sync",
+          "setting.chinahat.colorcount.name": "Quartet",
+          "setting.chinahat.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          }
+        },
+        "group.chinahat.alpha.name": {
+          "state": false,
+          "setting.chinahat.centeralpha.name": 1.0,
+          "setting.chinahat.edgealpha.name": 0.4
+        },
+        "setting.chinahat.renderonfriends.name": true,
+        "setting.chinahat.rotationspeed.name": -0.2
+      }
+    },
+    {
+      "friendstargetrender": {
+        "enabled": false,
+        "bind": -1,
+        "group.friendstargetrender.colors.name": {
+          "state": false,
+          "setting.friendstargetrender.colormode.name": "Custom",
+          "setting.friendstargetrender.colorcount.name": "Solo",
+          "setting.friendstargetrender.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          }
+        },
+        "setting.friendstargetrender.rendertype.name": "Legacy",
+        "group.friendstargetrender.legacy.name": {
+          "state": false,
+          "setting.friendstargetrender.legacytexture.name": "Capture",
+          "setting.friendstargetrender.optimalaim.name": false,
+          "setting.friendstargetrender.legacysize.name": 1.0
+        },
+        "group.friendstargetrender.ghosts.name": {
+          "state": false,
+          "group.friendstargetrender.ghosts.visual.name": {
+            "state": false,
+            "setting.friendstargetrender.ghoststexture.name": "Soft",
+            "setting.friendstargetrender.ghostsblend.name": "Plasma"
+          },
+          "group.friendstargetrender.ghosts.animation.name": {
+            "state": false,
+            "setting.friendstargetrender.ghostslength.name": 1.3,
+            "setting.friendstargetrender.ghoststrajectory.name": "Standard"
+          },
+          "group.friendstargetrender.ghosts.size.name": {
+            "state": false,
+            "setting.friendstargetrender.ghostsradiusmodifier.name": 1.6,
+            "setting.friendstargetrender.ghostsheadsize.name": 0.7,
+            "setting.friendstargetrender.ghoststailsize.name": 0.1,
+            "setting.friendstargetrender.ghostscount.name": 4.0,
+            "setting.friendstargetrender.ghostssubdivision.name": 5.0
+          }
+        },
+        "group.friendstargetrender.crystals.name": {
+          "state": false,
+          "setting.friendstargetrender.crystalsdistance.name": 0.5,
+          "setting.friendstargetrender.crystalssize.name": 0.35,
+          "setting.friendstargetrender.crystalsglow.name": true,
+          "setting.friendstargetrender.crystalsglowsize.name": 1.5,
+          "setting.friendstargetrender.crystalsorientation.name": "Center"
+        },
+        "group.friendstargetrender.behavior.name": {
+          "state": false,
+          "setting.friendstargetrender.showon.name": "Friends",
+          "setting.friendstargetrender.priority.name": "Friend",
+          "setting.friendstargetrender.followtime.name": 5.0,
+          "setting.friendstargetrender.speedmod.name": 0.7,
+          "setting.friendstargetrender.maxdistance.name": 128.0
+        }
+      }
+    },
+    {
+      "handsshader": {
+        "enabled": false,
+        "bind": -1,
+        "group.handsshader.mode.name": {
+          "state": false,
+          "setting.handsshader.mainshader.name": "Glass",
+          "setting.handsshader.dualshadermode.name": true
+        },
+        "group.handsshader.dualmode.name": {
+          "state": false,
+          "setting.handsshader.shader1.name": "Glow",
+          "setting.handsshader.shader2.name": "Smoke",
+          "setting.handsshader.blendmode.name": "Add",
+          "setting.handsshader.blendintensity.name": 1.0,
+          "setting.handsshader.shader1strength.name": 1.0,
+          "setting.handsshader.shader2strength.name": 1.0
+        },
+        "group.handsshader.solid.name": {
+          "state": false,
+          "setting.handsshader.solidcolor1.name": -1499549,
+          "setting.handsshader.solidcolor2.name": -6596170,
+          "setting.handsshader.gradientspeed.name": 0.5
+        },
+        "group.handsshader.chroma.name": {
+          "state": false,
+          "setting.handsshader.chromaspeed.name": 0.3,
+          "setting.handsshader.chromasaturation.name": 0.5,
+          "setting.handsshader.chromabrightness.name": 1.0
+        },
+        "group.handsshader.balatro.name": {
+          "state": false,
+          "setting.handsshader.balatrospeed.name": 0.5,
+          "setting.handsshader.balatromaincolor.name": -2210757,
+          "setting.handsshader.balatrocolor2.name": -16749644,
+          "setting.handsshader.balatrocolor3.name": -15326427,
+          "setting.handsshader.balatrocolor4.name": -10918400
+        },
+        "group.handsshader.smoke.name": {
+          "state": false,
+          "setting.handsshader.smokecolor.name": -6969946,
+          "setting.handsshader.smokeintensity.name": 1.0,
+          "setting.handsshader.smokespeed.name": 0.5
+        },
+        "group.handsshader.stripes.name": {
+          "state": false,
+          "setting.handsshader.stripescolor1.name": -8943479,
+          "setting.handsshader.stripescolor2.name": -10853018,
+          "setting.handsshader.stripeswidth.name": 0.3,
+          "setting.handsshader.stripesspeed.name": 0.3
+        },
+        "group.handsshader.snow.name": {
+          "state": false,
+          "setting.handsshader.snowcolor.name": -1,
+          "setting.handsshader.snowintensity.name": 1.0,
+          "setting.handsshader.snowspeed.name": 1.0
+        },
+        "group.handsshader.glow.name": {
+          "state": false,
+          "setting.handsshader.fillglow.name": true,
+          "setting.handsshader.glowradius.name": 0.04,
+          "setting.handsshader.glowpower.name": 0.75,
+          "setting.handsshader.glowcolor.name": -13330213,
+          "setting.handsshader.glowdispersion.name": 5.0
+        },
+        "group.handsshader.glass.name": {
+          "state": false,
+          "setting.handsshader.glasshidehand.name": true,
+          "group.handsshader.glass.handeffect.name": {
+            "state": false,
+            "setting.handsshader.glassblursize.name": 50.0,
+            "setting.handsshader.glassquality.name": 10.0,
+            "setting.handsshader.glassdirection.name": 10.0,
+            "setting.handsshader.glassbrightness.name": 1.1
+          },
+          "group.handsshader.glass.backgroundeffect.name": {
+            "state": false,
+            "setting.handsshader.glassbackgroundblur.name": 70.0
+          },
+          "group.handsshader.glass.advanced.name": {
+            "state": false,
+            "setting.handsshader.glassrefraction.name": 1.0,
+            "setting.handsshader.glassdistortion.name": false,
+            "setting.handsshader.glasschromatic.name": true
+          }
+        },
+        "group.handsshader.invert.name": {
+          "state": false,
+          "setting.handsshader.inverthidehand.name": true,
+          "setting.handsshader.invertintensity.name": 1.0,
+          "setting.handsshader.inverthue.name": false,
+          "setting.handsshader.invertsaturation.name": false,
+          "setting.handsshader.invertbrightness.name": false,
+          "setting.handsshader.invertedgeglow.name": 0.5,
+          "setting.handsshader.invertglowcolor.name": -16711681
+        }
+      }
+    },
+    {
+      "hitboxes": {
+        "enabled": false,
+        "bind": -1,
+        "group.hitboxes.render.name": {
+          "state": false,
+          "setting.hitboxes.rendermode.name": "Both",
+          "setting.hitboxes.eyesline.name": false
+        },
+        "group.hitboxes.colors.name": {
+          "state": false,
+          "setting.hitboxes.colormode.name": "Sync",
+          "setting.hitboxes.color.name": -1,
+          "setting.hitboxes.friendcolor.name": -16711936
+        }
+      }
+    },
+    {
+      "jumpcircles": {
+        "enabled": false,
+        "bind": -1,
+        "group.jumpcircles.colors.name": {
+          "state": false,
+          "setting.jumpcircles.colormode.name": "Sync",
+          "setting.jumpcircles.colorcount.name": "Solo",
+          "setting.jumpcircles.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.jumpcircles.coloranimation.name": "Wave"
+        },
+        "group.jumpcircles.appearance.name": {
+          "state": false,
+          "setting.jumpcircles.circlestyle.name": "Default",
+          "setting.jumpcircles.appearanimationtype.name": "Both",
+          "setting.jumpcircles.disappearanimationtype.name": "Both"
+        },
+        "group.jumpcircles.duration.name": {
+          "state": false,
+          "setting.jumpcircles.appearduration.name": 1.0,
+          "setting.jumpcircles.existduration.name": 1.5,
+          "setting.jumpcircles.disappearduration.name": 1.0
+        },
+        "group.jumpcircles.animation.name": {
+          "state": false,
+          "setting.jumpcircles.appearinterpolation.name": "Bounce",
+          "setting.jumpcircles.disappearinterpolation.name": "Smooth",
+          "setting.jumpcircles.rotatespeed.name": 2.0,
+          "setting.jumpcircles.circlescale.name": 1.0,
+          "setting.jumpcircles.bright.name": 1.0
+        }
+      }
+    },
+    {
+      "targetrender": {
+        "enabled": false,
+        "bind": -1,
+        "group.targetrender.colors.name": {
+          "state": false,
+          "setting.targetrender.colormode.name": "Sync",
+          "setting.targetrender.colorcount.name": "Solo",
+          "setting.targetrender.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          }
+        },
+        "setting.targetrender.rendertype.name": "Legacy",
+        "group.targetrender.legacy.name": {
+          "state": false,
+          "setting.targetrender.legacytexture.name": "Capture",
+          "setting.targetrender.optimalaim.name": false,
+          "setting.targetrender.staticmode.name": false,
+          "setting.targetrender.legacysize.name": 1.0
+        },
+        "group.targetrender.ghosts.name": {
+          "state": false,
+          "group.targetrender.ghosts.visual.name": {
+            "state": false,
+            "setting.targetrender.ghoststexture.name": "Soft",
+            "setting.targetrender.ghostsblend.name": "Plasma"
+          },
+          "group.targetrender.ghosts.animation.name": {
+            "state": false,
+            "setting.targetrender.ghostslength.name": 1.3,
+            "setting.targetrender.ghoststrajectory.name": "Standard"
+          },
+          "group.targetrender.ghosts.size.name": {
+            "state": false,
+            "setting.targetrender.ghostsradiusmodifier.name": 1.6,
+            "setting.targetrender.ghostsheadsize.name": 0.7,
+            "setting.targetrender.ghoststailsize.name": 0.1,
+            "setting.targetrender.ghostscount.name": 4.0,
+            "setting.targetrender.ghostssubdivision.name": 5.0
+          }
+        },
+        "group.targetrender.crystals.name": {
+          "state": false,
+          "setting.targetrender.crystalsdistance.name": 0.7,
+          "setting.targetrender.crystalssize.name": 0.35,
+          "setting.targetrender.crystalsglow.name": true,
+          "setting.targetrender.crystalsglowsize.name": 1.5,
+          "setting.targetrender.crystalsorientation.name": "Center"
+        },
+        "group.targetrender.behavior.name": {
+          "state": false,
+          "setting.targetrender.followtime.name": 0.0,
+          "setting.targetrender.speedmod.name": 0.5,
+          "setting.targetrender.maxdistance.name": 64.0,
+          "setting.targetrender.disableredeffect.name": false
+        }
+      }
+    },
+    {
+      "trails": {
+        "enabled": false,
+        "bind": -1,
+        "group.trails.colors.name": {
+          "state": false,
+          "setting.trails.colormode.name": "Sync",
+          "setting.trails.colorcount.name": "Solo",
+          "setting.trails.gradientcolors.name": {
+            "selectedColorIndex": 0,
+            "colors": [
+              -1499549,
+              -13273872,
+              -6596170,
+              -409301
+            ]
+          },
+          "setting.trails.coloranimation.name": "Wave"
+        },
+        "group.trails.render.name": {
+          "state": false,
+          "setting.trails.players.name": "Trail",
+          "setting.trails.friends.name": false,
+          "setting.trails.onlyf5.name": false
+        },
+        "group.trails.style.name": {
+          "state": false,
+          "setting.trails.style.name": "Solid",
+          "setting.trails.renderhalf.name": false,
+          "setting.trails.alphafactor.name": 50.0,
+          "setting.trails.alpha.name": 100.0
+        },
+        "group.trails.dimensions.name": {
+          "state": false,
+          "setting.trails.down.name": 0.0,
+          "setting.trails.duration.name": 1.5,
+          "setting.trails.debuglines.name": false,
+          "setting.trails.linewidth.name": 3.0
+        }
+      }
+    },
+    {
+      "bright": {
+        "enabled": false,
+        "bind": -1,
+        "setting.worldtweaks.bright.name": 1.0
+      }
+    },
+    {
+      "fog": {
+        "enabled": false,
+        "bind": -1,
+        "group.worldtweaks.fog.name": {
+          "state": false,
+          "setting.worldtweaks.fogdistance.name": 100.0,
+          "setting.worldtweaks.customfogcolor.name": false,
+          "setting.worldtweaks.fogcolor.name": -2525353
+        }
+      }
+    },
+    {
+      "gps": {
+        "enabled": false,
+        "bind": -1,
+        "setting.gps.anchor.name": "Point",
+        "group.gps.arrow.name": {
+          "state": false,
+          "setting.gps.arrowtype.name": "Fill",
+          "setting.gps.arrowsize.name": 16.0,
+          "setting.gps.arrowradius.name": 50.0
+        },
+        "group.gps.marker.name": {
+          "state": false,
+          "setting.gps.showbeam.name": true,
+          "setting.gps.markersize.name": 16.0
+        },
+        "group.gps.distance.name": {
+          "state": false,
+          "setting.gps.showdistance.name": false,
+          "setting.gps.distanceposition.name": "Arrow",
+          "setting.gps.distancetextposition.name": "Bottom",
+          "setting.gps.distancecolor.name": -1
+        },
+        "group.gps.autodelete.name": {
+          "state": false,
+          "setting.gps.autodelete.name": false,
+          "setting.gps.autodeletedistance.name": 5.0
+        }
+      }
+    },
+    {
+      "light": {
+        "enabled": false,
+        "bind": -1,
+        "group.worldtweaks.light.name": {
+          "state": false,
+          "setting.worldtweaks.customlightcolor.name": false,
+          "setting.worldtweaks.lightcolor.name": -2525353
+        }
+      }
+    },
+    {
+      "time": {
+        "enabled": false,
+        "bind": -1,
+        "setting.worldtweaks.time.name": 12.0
+      }
+    }
+  ],
+  "Draggables": [
+    {
+      "ModulesList": {
+        "x": 855,
+        "y": 3
+      }
+    },
+    {
+      "TargetHud": {
+        "x": 10,
+        "y": 40
+      }
+    },
+    {
+      "Potions": {
+        "x": 210,
+        "y": 10
+      }
+    },
+    {
+      "HotKeys": {
+        "x": 300,
+        "y": 10
+      }
+    },
+    {
+      "BossBars": {
+        "x": 480,
+        "y": 0
+      }
+    },
+    {
+      "Armor": {
+        "x": 580,
+        "y": 513
+      }
+    },
+    {
+      "Watermark": {
+        "x": 10,
+        "y": 10
+      }
+    },
+    {
+      "Inventory": {
+        "x": 390,
+        "y": 10
+      }
+    },
+    {
+      "Consumable": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "CoolDowns": {
+        "x": 120,
+        "y": 10
+      }
+    },
+    {
+      "Notifications": {
+        "x": 430,
+        "y": 50
+      }
+    },
+    {
+      "ScoreBoard": {
+        "x": 10,
+        "y": 100
+      }
+    },
+    {
+      "HotBar": {
+        "x": 389,
+        "y": 513
+      }
+    },
+    {
+      "PlayerInfo": {
+        "x": 3,
+        "y": 519
+      }
+    }
+  ]
+}
