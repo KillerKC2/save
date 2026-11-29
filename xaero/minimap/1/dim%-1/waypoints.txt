@@ -1,0 +1,6 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:1:1:320:~:-368:12:false:0:gui.xaero_default:false:0:0:false
+waypoint:спавнер блейзов:С:30:63:116:16:true:0:gui.xaero_default:false:0:0:false
+waypoint:портал:П:-11:54:34:2:false:0:gui.xaero_default:false:0:0:false

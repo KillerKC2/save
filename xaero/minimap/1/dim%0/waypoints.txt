@@ -1,0 +1,8 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:Пляж:П:-425:63:-178:7:true:0:gui.xaero_default:false:0:0:false
+waypoint:энд портал:Э:1495:-32:758:17:true:0:gui.xaero_default:false:0:0:false
+waypoint:зомби спавнер:З:-62:-36:213:14:true:0:gui.xaero_default:false:0:0:false
+waypoint:Дом:Д:-7:64:172:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:лес:Л:64:78:345:15:true:0:gui.xaero_default:false:0:0:false
